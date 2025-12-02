@@ -1,5 +1,5 @@
 import Main from "./components/Main/Main";
-import Sidebar from "./components/Sidebar/Sidebar";
+import Sidebar from "./components/Sidebar/sidebar";
 import ContextProvider from "./context/Context";
 
 const App = () => {
