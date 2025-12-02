@@ -1,6 +1,6 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-const API_KEY = "AIzaSyBGLuafHqgjqW2-oBk_p9zYs2nf2ZQzCCA"; 
+const API_KEY = "AIzaSyCSWJuA6NAQFvuuIxC2qQjtN2SLH2FuzqA"; 
 const MODEL_NAME = "gemini-2.0-flash";
 
 const genAI = new GoogleGenerativeAI(API_KEY);
