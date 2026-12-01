@@ -1,16 +1,29 @@
-# React + Vite
+# Gemini Chat
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A conversational web app built on the Google Gemini large language model API. It was built to learn how an LLM API, prompt handling and response rendering fit into a React front end.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Chat interface with prompt input and formatted model responses
+- Sidebar with recent prompts and a new-chat option
+- Shared state through React Context
+- Responsive layout
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 19 · Vite · Google Gemini API (`gemini-2.0-flash`, via `@google/generative-ai`)
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+git clone https://github.com/Jiya9115/gemini-clone.git
+cd gemini-clone
+npm install
+npm run dev
+```
+
+Add your own Gemini API key in `src/config/gemini.js`; it currently holds the placeholder `YOUR_API_KEY`. For a public deployment, call Gemini from a small server-side function so the key is not shipped to the browser.
+
+## Author
+
+Jiya Unadkat · [Portfolio](https://myportfolio-seven-ebon-40.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jiya-unadkat-55647931a/)
